@@ -1,0 +1,126 @@
+/* --- Fondo general de la página --- */
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); /* Degradado oscuro */
+  font-family: 'Segoe UI', sans-serif; /* Tipografía */
+  min-height: 100vh; /* Altura mínima de pantalla completa */
+  color: #eee; /* Color de texto claro */
+}
+
+/* --- Encabezado superior --- */
+header {
+  background: linear-gradient(90deg, #141e30, #243b55); /* Degradado horizontal */
+  color: #fff; /* Texto blanco */
+  padding: 25px 0; /* Espaciado interno */
+  text-align: center; /* Centrado */
+  margin-bottom: 35px; /* Separación inferior */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4); /* Sombra */
+}
+header h1 {
+  margin: 0; /* Quita márgenes */
+  font-weight: bold; /* Texto grueso */
+  font-size: 2.2rem; /* Tamaño grande */
+  text-shadow: 0 2px 8px rgba(0,0,0,0.6); /* Sombra al texto */
+}
+header p {
+  margin: 5px 0 0;
+  font-size: 1rem;
+  opacity: 0.85; /* Ligeramente transparente */
+}
+
+/* --- Tarjetas de contenido --- */
+.card {
+  border-radius: 18px; /* Bordes redondeados */
+  box-shadow: 0 6px 16px rgba(0,0,0,0.35); /* Sombra */
+  margin-bottom: 25px;
+  overflow: hidden; /* Oculta desbordes */
+  background-color: #1a1a1a; /* Fondo oscuro */
+  color: #eee; /* Texto claro */
+  transition: 0.3s; /* Animación suave */
+}
+.card:hover {
+  transform: translateY(-4px); /* Se levanta al pasar el mouse */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5); /* Sombra más fuerte */
+}
+
+/* --- Encabezados de cada tarjeta --- */
+.card-header {
+  font-weight: bold;
+  font-size: 1.1rem;
+  background: #0d6efd; /* Azul Bootstrap */
+  color: white;
+  display: flex; /* Ícono + texto alineados */
+  align-items: center;
+  gap: 10px; /* Espacio entre ícono y texto */
+  padding: 12px 16px;
+}
+.card-header i {
+  font-size: 1.3rem;
+  transition: transform 0.3s ease; /* Animación al icono */
+}
+.card-header:hover i {
+  transform: rotate(-10deg) scale(1.1); /* Efecto hover */
+}
+
+/* --- Área donde se escribe el código fuente --- */
+textarea {
+  resize: none; /* Desactiva redimensionado */
+  font-family: monospace; /* Fuente estilo código */
+  background: #111; /* Fondo negro */
+  color: #eee; /* Texto claro */
+  border-radius: 10px;
+  padding: 12px;
+  border: 1px solid #333; /* Borde gris oscuro */
+}
+
+/* --- Bloques de salida (tipo consola) --- */
+pre {
+  background: #111; /* Fondo negro */
+  color: #00ff9d; /* Verde neón estilo terminal */
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  font-family: "Courier New", monospace; /* Tipografía de consola */
+  margin: 0;
+  opacity: 0; /* Inicialmente invisible */
+  transform: translateY(10px); /* Ligeramente desplazado */
+  animation: fadeIn 0.6s forwards; /* Animación de aparición */
+}
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0); /* Aparece en su lugar */
+  }
+}
+
+/* --- Botón compilar --- */
+.btn-compile {
+  background: #ff6b35; /* Naranja fuerte */
+  border: none;
+  border-radius: 30px; /* Bordes circulares */
+  font-weight: bold;
+  font-size: 1rem;
+  padding: 10px 25px;
+  transition: all 0.3s ease; /* Animación */
+}
+.btn-compile:hover {
+  background: #ff3c00; /* Más rojo al pasar mouse */
+  transform: translateY(-2px) scale(1.05); /* Efecto de "salto" */
+  box-shadow: 0 4px 15px rgba(255,100,50,0.5); /* Resplandor naranja */
+}
+
+/* --- Pie de página --- */
+footer {
+  text-align: center;
+  color: #ddd;
+  padding: 15px;
+  margin-top: 40px;
+  font-size: 0.9rem;
+  background: linear-gradient(270deg, #141e30, #243b55, #141e30); /* Degradado animado */
+  background-size: 600% 600%;
+  animation: gradientMove 15s ease infinite; /* Animación continua */
+}
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}

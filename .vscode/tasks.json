@@ -1,0 +1,27 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Compilar Servidor",
+            "type": "shell",
+            "command": "g++",
+            "args": [
+                "server.cpp",
+                "-o",
+                "servidor.exe",
+                "-std=c++11",
+                "-lws2_32",
+                "-lmswsock"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "reveal": "always",
+                "panel": "new"
+            },
+            "problemMatcher": ["$gcc"]
+        }
+    ]
+}
