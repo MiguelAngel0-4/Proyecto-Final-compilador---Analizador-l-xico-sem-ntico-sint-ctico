@@ -10,7 +10,7 @@
 
 (verifica en la ruta http://localhost:8080 si aparace reflajado el analizador)
 
--*Cuarto paso*: En la barra de texto escribir el codigo de petición para se analizado.
+-*Cuarto paso*: En la barra de texto escribir el codigo de petición para ser analizado.
 
 
 **Nota:** para detener el servidor, ubicarse en la terminal Bash de VisualCode y presionar "Crtl + C" se cancelará el servidor en la ruta.
